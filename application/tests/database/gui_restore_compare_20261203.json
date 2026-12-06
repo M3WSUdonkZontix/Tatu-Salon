@@ -1,0 +1,107 @@
+{
+  "method": "pgAdmin custom backup and restore, compared through PostgreSQL SELECT",
+  "date": "2026-12-03",
+  "tables": {
+    "tattoo_salon": {
+      "users": {
+        "rows": 6,
+        "sha256": "e4acec95fbf54dea623aa51b5b69d53cfa3e4bc8ac594318b9b95ecad848cbb8"
+      },
+      "clients": {
+        "rows": 3,
+        "sha256": "56087fb37149853fd0f9bed05c4e8092b6e5c3936efedfa3cb165750f3b8da08"
+      },
+      "masters": {
+        "rows": 2,
+        "sha256": "a47a2a02827ea4233e122770f17d11e5396eb74ff403fd2a765a5f86a5902ca6"
+      },
+      "salons": {
+        "rows": 2,
+        "sha256": "3262f7f2c7deaaffc69d635aa8f6b8a1eecbbbe9ba6ef29a40e879ab46447ff5"
+      },
+      "service_categories": {
+        "rows": 3,
+        "sha256": "0a63c165a9f293c0d279f6c6a1989b963eaef350f09fc4cde1e6023649c8bf6b"
+      },
+      "services": {
+        "rows": 6,
+        "sha256": "3fa74793f3b385179c3d4f9ff769b0088414638114c4f97c76b4616441272f7e"
+      },
+      "appointments": {
+        "rows": 5,
+        "sha256": "e5a55ba2f9cedcf23100dc36139d6c3fd69ce02bb4cdfde871c3aec2d4fb60fc"
+      },
+      "appointment_status_history": {
+        "rows": 7,
+        "sha256": "ae9fa92c15ab7da9c147b111a364639f0d1a2ab14e6f755bb60cb83d2a40b84e"
+      },
+      "sketches": {
+        "rows": 1,
+        "sha256": "67642f96b5c8eb4419d08637c3bb38e569fb655d0783bd0fe18df33ea70ffb4e"
+      },
+      "reviews": {
+        "rows": 1,
+        "sha256": "5f06525a646644b1687431abcc4e31f238057e976ede142b6d10d115ab8a88d1"
+      },
+      "waitlist_entries": {
+        "rows": 1,
+        "sha256": "404228b818eefdec752f1240ec574a3a8abb7abf236f7fbe2687b1ed7830e664"
+      },
+      "security_events": {
+        "rows": 16,
+        "sha256": "6acbd8895fbe2124183d9b48716f30c161a6f8d68ae7a9cf7e8c6a2b995a8f18"
+      }
+    },
+    "salon_gui_restore_20261203": {
+      "users": {
+        "rows": 6,
+        "sha256": "e4acec95fbf54dea623aa51b5b69d53cfa3e4bc8ac594318b9b95ecad848cbb8"
+      },
+      "clients": {
+        "rows": 3,
+        "sha256": "56087fb37149853fd0f9bed05c4e8092b6e5c3936efedfa3cb165750f3b8da08"
+      },
+      "masters": {
+        "rows": 2,
+        "sha256": "a47a2a02827ea4233e122770f17d11e5396eb74ff403fd2a765a5f86a5902ca6"
+      },
+      "salons": {
+        "rows": 2,
+        "sha256": "3262f7f2c7deaaffc69d635aa8f6b8a1eecbbbe9ba6ef29a40e879ab46447ff5"
+      },
+      "service_categories": {
+        "rows": 3,
+        "sha256": "0a63c165a9f293c0d279f6c6a1989b963eaef350f09fc4cde1e6023649c8bf6b"
+      },
+      "services": {
+        "rows": 6,
+        "sha256": "3fa74793f3b385179c3d4f9ff769b0088414638114c4f97c76b4616441272f7e"
+      },
+      "appointments": {
+        "rows": 5,
+        "sha256": "e5a55ba2f9cedcf23100dc36139d6c3fd69ce02bb4cdfde871c3aec2d4fb60fc"
+      },
+      "appointment_status_history": {
+        "rows": 7,
+        "sha256": "ae9fa92c15ab7da9c147b111a364639f0d1a2ab14e6f755bb60cb83d2a40b84e"
+      },
+      "sketches": {
+        "rows": 1,
+        "sha256": "67642f96b5c8eb4419d08637c3bb38e569fb655d0783bd0fe18df33ea70ffb4e"
+      },
+      "reviews": {
+        "rows": 1,
+        "sha256": "5f06525a646644b1687431abcc4e31f238057e976ede142b6d10d115ab8a88d1"
+      },
+      "waitlist_entries": {
+        "rows": 1,
+        "sha256": "404228b818eefdec752f1240ec574a3a8abb7abf236f7fbe2687b1ed7830e664"
+      },
+      "security_events": {
+        "rows": 16,
+        "sha256": "6acbd8895fbe2124183d9b48716f30c161a6f8d68ae7a9cf7e8c6a2b995a8f18"
+      }
+    }
+  },
+  "all12Match": true
+}

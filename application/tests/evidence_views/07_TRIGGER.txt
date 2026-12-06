@@ -1,0 +1,26 @@
+﻿PSQL — фрагмент фактического журнала
+
+AUDIT TRIGGER RESULTS'
+AUDIT TRIGGER RESULTS
+SELECT appointment_id,old_status,new_status,actor_user_id FROM appointment_status_history ORDER BY id;
+ appointment_id | old_status | new_status | actor_user_id 
+----------------+------------+------------+---------------
+              1 |            | CONFIRMED  |             4
+              2 |            | CONFIRMED  |             5
+              1 | CONFIRMED  | COMPLETED  |             2
+              2 | CONFIRMED  | CANCELED   |             5
+              3 |            | CONFIRMED  |             4
+              4 |            | CONFIRMED  |             5
+              5 |            | CONFIRMED  |             4
+(7 rows)
+
+\echo 'PROCEDURE AND TRIGGER DEFINITIONS'
+PROCEDURE AND TRIGGER DEFINITIONS
+SELECT proname,prokind FROM pg_proc WHERE proname IN ('book_appointment','record_appointment_status','update_service_name');
+          proname          | prokind 
+---------------------------+---------
+ update_service_name       | p
+ book_appointment          | f
+ record_appointment_status | f
+(3 rows)
+

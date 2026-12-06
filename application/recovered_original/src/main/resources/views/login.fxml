@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER"
+      xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml"
+
+      stylesheets="@/css/style.css">
+    <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+    <Label text="Вход в систему тату-салона" style="-fx-font-size: 18px;"/>
+    <TextField fx:id="loginField" promptText="Логин" maxWidth="250"/>
+    <PasswordField fx:id="passwordField" promptText="Пароль" maxWidth="250"/>
+    <Button text="Войти" disable="true"/>
+    <Button text="Регистрация" disable="true" style="-fx-background-color: transparent; -fx-text-fill: #4CAF50;"/>
+    <Label fx:id="errorLabel" text="Восстановлен экран входа.&#10;Авторизация и регистрация пока не подключены." wrapText="true" maxWidth="340" style="-fx-text-fill: #e0b46a; -fx-text-alignment: center;"/>
+</VBox>

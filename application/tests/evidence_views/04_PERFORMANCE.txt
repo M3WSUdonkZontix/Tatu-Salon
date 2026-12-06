@@ -1,0 +1,23 @@
+﻿EXPLAIN ANALYZE — строки фактического журнала
+100000 строк / 500 мастеров, отдельная схема practice_perf
+
+\echo 'BEFORE INDEX: 100000 synthetic rows'
+BEFORE INDEX: 100000 synthetic rows
+Index Cond: (id = 7)
+->  Seq Scan on appointments a  (cost=0.00..2137.00 rows=66 width=9) (actual time=0.078..21.802 rows=67.00 loops=1)
+Rows Removed by Filter: 99933
+Execution Time: 22.284 ms
+\echo 'AFTER INDEX: same query and data'
+AFTER INDEX: same query and data
+Index Cond: (id = 7)
+->  Bitmap Index Scan on benchmark_master_status  (cost=0.00..4.96 rows=67 width=0) (actual time=0.025..0.025 rows=67.00 loops=1)
+Index Cond: ((master_id = 7) AND (status = 'COMPLETED'::text))
+Execution Time: 3.259 ms
+\echo 'ACTUAL APPLICATION QUERY'
+ACTUAL APPLICATION QUERY
+->  Seq Scan on appointments a  (cost=0.00..15.70 rows=570 width=40) (actual time=0.075..0.076 rows=5.00 loops=1)
+->  Seq Scan on masters m  (cost=0.00..11.10 rows=110 width=326) (actual time=0.068..0.069 rows=2.00 loops=1)
+->  Seq Scan on services s  (cost=0.00..12.80 rows=280 width=226) (actual time=0.059..0.061 rows=6.00 loops=1)
+Execution Time: 0.359 ms
+
+Полный план: application/tests/database/performance.log

@@ -1,0 +1,17 @@
+﻿REST API — фактические ответы проверки входа
+
+Prepare lockout account
+POST /api/auth/register
+Expected 201; actual 201; Pass
+
+Five failed attempts block account
+ASSERT state
+Expected True; actual True; Pass
+
+Correct password cannot bypass lock
+POST /api/auth/login
+Expected 429; actual 429; Pass
+
+Lock revokes existing sessions
+GET /api/me
+Expected 401; actual 401; Pass

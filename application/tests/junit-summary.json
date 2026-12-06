@@ -1,0 +1,34 @@
+[
+  {
+    "name": "com.tattoosalon.client.ApiClientTest",
+    "tests": "4",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "0.479"
+  },
+  {
+    "name": "com.tattoosalon.server.DatabaseResilienceTest",
+    "tests": "5",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "6.885"
+  },
+  {
+    "name": "com.tattoosalon.server.HealthControllerTest",
+    "tests": "2",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "1.378"
+  },
+  {
+    "name": "com.tattoosalon.server.ScheduleRulesTest",
+    "tests": "12",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "0.154"
+  }
+]

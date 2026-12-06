@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10"
+      xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.tattoosalon.controllers.AppointmentsController"
+      stylesheets="@/css/style.css">
+    <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+    <Label text="Мои записи" style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+    <Label fx:id="infoLabel" textFill="#666" />
+    <TableView fx:id="appointmentsTable">
+        <columns>
+            <TableColumn fx:id="masterColumn" text="Мастер" prefWidth="150"/>
+            <TableColumn fx:id="serviceColumn" text="Услуга" prefWidth="150"/>
+            <TableColumn fx:id="dateColumn" text="Дата и время" prefWidth="180"/>
+            <TableColumn fx:id="statusColumn" text="Статус" prefWidth="100"/>
+            <TableColumn fx:id="priceColumn" text="Цена" prefWidth="100"/>
+        </columns>
+    </TableView>
+    <Button text="Отменить выбранную запись" onAction="#cancelAppointment"/>
+    <Button text="Обновить" onAction="#refreshAppointments"/>
+</VBox>

@@ -1,0 +1,12 @@
+[
+  {
+    "module": "tattoo-client",
+    "comparedEntries": 20,
+    "equal": true
+  },
+  {
+    "module": "tattoo-server",
+    "comparedEntries": 47,
+    "equal": true
+  }
+]

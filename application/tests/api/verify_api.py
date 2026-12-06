@@ -1,0 +1,105 @@
+from pathlib import Path
+import os,json,secrets,urllib.request,urllib.error,datetime,concurrent.futures,sys,io
+from PIL import Image,ImageDraw
+ROOT=Path(os.environ['SALON_TEST_WORK']).resolve()
+(ROOT/'work/secrets').mkdir(parents=True,exist_ok=True)
+state=json.loads((ROOT/'work/secrets/qa-state.json').read_text(encoding='utf-8'))
+admin=state['admin']['token'];one=state['accounts']['client_one']['auth']['token'];two=state['accounts']['client_two']['auth']['token'];master=state['accounts']['master_engels']['auth']['token'];other=state['accounts']['master_saratov']['auth']['token']
+BASE=os.environ.get('SALON_API_URL','http://127.0.0.1:18083');open_http=urllib.request.build_opener(urllib.request.ProxyHandler({}));checks=[]
+def req(method,path,body=None,token=None,raw=None,content='application/json'):
+ data=raw if raw is not None else (None if body is None else json.dumps(body).encode())
+ headers={'Content-Type':content}
+ if token:headers['Authorization']='Bearer '+token
+ request=urllib.request.Request(BASE+path,data=data,headers=headers,method=method)
+ try:
+  with open_http.open(request,timeout=15) as response:
+   result=response.read();return response.status,json.loads(result or b'null') if 'json' in response.headers.get('Content-Type','') else result
+ except urllib.error.HTTPError as ex:
+  result=ex.read()
+  try:result=json.loads(result or b'null')
+  except Exception:result={'message':'non-JSON error'}
+  return ex.code,result
+def check(name,method,path,expected,body=None,token=None,**kwargs):
+ code,result=req(method,path,body,token,**kwargs)
+ checks.append({'name':name,'method':method,'path':path,'expected':expected,'actual':code,'status':'Pass' if code==expected else 'Fail','result':result if isinstance(result,dict) and 'token' not in result else ('binary '+str(len(result))+' bytes' if isinstance(result,bytes) else 'response received')})
+ print(('PASS' if code==expected else 'FAIL')+' '+name+': '+str(code))
+ return result
+def assertion(name,passed,details):checks.append({'name':name,'expected':True,'actual':bool(passed),'status':'Pass' if passed else 'Fail','result':details});print(('PASS' if passed else 'FAIL')+' '+name)
+today=datetime.date.today();day=today+datetime.timedelta(days=5);base=f'{day}T'
+health=check('Live PostgreSQL health','GET','/api/health',200)
+check('Anonymous appointment request','GET',f'/api/appointments?from={today}&to={day}',401)
+check('Client identity','GET','/api/me',200,token=one)
+check('Duplicate username rollback','POST','/api/auth/register',409,dict(username='client_one',password=secrets.token_urlsafe(15),fullName='Duplicate test',phone='+79998887766',email=''))
+check('Registration validation','POST','/api/auth/register',400,dict(username='bad',password='short',fullName='',phone='x',email=''))
+check('SQL injection rejected','POST','/api/auth/login',401,dict(username="' OR 1=1 --",password='invalid-value'))
+check('Foreign admin operation forbidden','POST','/api/admin/categories',403,{'name':'Forbidden'},one)
+masters=check('Master search','GET','/api/masters?search='+urllib.parse.quote('Энгельс'),200,token=one)
+assertion('Master search has one result',len(masters)==1,'Search by display name')
+services=check('Service categories filter','GET','/api/services?categoryId=2',200,token=one)
+assertion('Service filter returns requested category',all(x['categoryId']==2 for x in services),'Category 2')
+a=check('Book a session','POST','/api/appointments',201,{'masterId':1,'serviceId':1,'appointmentTime':base+'10:00:00'},one)
+aid=a.get('id',0)
+check('Overlap across service duration rejected','POST','/api/appointments',409,{'masterId':1,'serviceId':2,'appointmentTime':base+'10:30:00'},two)
+b=check('Adjacent interval allowed','POST','/api/appointments',201,{'masterId':1,'serviceId':2,'appointmentTime':base+'11:00:00'},two);bid=b.get('id',0)
+check('Past date rejected','POST','/api/appointments',400,{'masterId':1,'serviceId':1,'appointmentTime':f'{today}T10:00:00'},one)
+check('Closing-time duration rejected','POST','/api/appointments',400,{'masterId':1,'serviceId':2,'appointmentTime':base+'19:00:00'},one)
+check('Foreign client cannot cancel','PUT',f'/api/appointments/{aid}/status',404,{'status':'CANCELED'},two)
+check('Other master cannot finish','PUT',f'/api/appointments/{aid}/status',404,{'status':'COMPLETED'},other)
+check('Client cannot finish','PUT',f'/api/appointments/{aid}/status',403,{'status':'COMPLETED'},one)
+ownrows=check('Private appointment list','GET',f'/api/appointments?from={today}&to={day}',200,token=two)
+assertion('Client cannot see foreign record',all(x['id']!=aid for x in ownrows),'Filtered by authenticated client_id')
+check('Review before a visit denied','POST','/api/reviews',409,{'masterId':2,'rating':5,'comment':'Not visited'},one)
+check('Master finishes own session','PUT',f'/api/appointments/{aid}/status',200,{'status':'COMPLETED'},master)
+check('Review after completed visit','POST','/api/reviews',201,{'masterId':1,'rating':5,'comment':'Учебный отзыв: запись и завершение сеанса проверены.'},one)
+check('Duplicate review denied','POST','/api/reviews',409,{'masterId':1,'rating':4,'comment':'Duplicate'},one)
+check('Repeat final status denied','PUT',f'/api/appointments/{aid}/status',409,{'status':'CANCELED'},one)
+hist=check('History contains two states','GET',f'/api/history?appointmentId={aid}',200,token=one)
+assertion('Audit trigger records transition',len(hist)==2 and {h['newStatus'] for h in hist}=={'CONFIRMED','COMPLETED'},'INSERT and UPDATE recorded by database trigger')
+check('Archive completed session','DELETE',f'/api/appointments/{aid}',200,token=master)
+hist=check('History survives archiving','GET',f'/api/history?appointmentId={aid}',200,token=one)
+assertion('Archived history retained',len(hist)==2,'No cascading deletion')
+check('Client cancels own session','PUT',f'/api/appointments/{bid}/status',200,{'status':'CANCELED'},two)
+check('Canceled interval can be reused','POST','/api/appointments',201,{'masterId':1,'serviceId':1,'appointmentTime':base+'11:00:00'},one)
+with concurrent.futures.ThreadPoolExecutor(2) as pool:
+ futures=[pool.submit(req,'POST','/api/appointments',{'masterId':1,'serviceId':1,'appointmentTime':base+'15:00:00'},token) for token in [one,two]]
+ codes=sorted(f.result()[0] for f in futures)
+assertion('Concurrent booking creates one session',codes==[201,409],codes)
+cat=check('Create category','POST','/api/admin/categories',201,{'name':'QA category'},admin);cid=cat.get('id',0)
+service=check('Create service','POST','/api/admin/services',201,dict(categoryId=cid,name='QA service',basePrice=1200,complexity=1,durationMinutes=30),admin);sid=service.get('id',0)
+check('Category trigger denies deletion with service','DELETE',f'/api/admin/categories/{cid}',409,token=admin)
+check('Price validation','POST','/api/admin/services',400,dict(categoryId=cid,name='Bad',basePrice=-1,complexity=1,durationMinutes=30),admin)
+check('Duration multiple validation','POST','/api/admin/services',400,dict(categoryId=cid,name='Bad duration',basePrice=100,complexity=1,durationMinutes=45),admin)
+check('Delete unused service','DELETE',f'/api/admin/services/{sid}',200,token=admin)
+check('Delete unused category','DELETE',f'/api/admin/categories/{cid}',200,token=admin)
+waitday=day+datetime.timedelta(days=1)
+w=check('Create waitlist entry','POST','/api/waitlist',201,dict(masterId=1,serviceId=1,preferredDate=str(waitday)),one);wid=w.get('id',0)
+check('Duplicate waitlist prevented','POST','/api/waitlist',409,dict(masterId=1,serviceId=1,preferredDate=str(waitday)),one)
+check('Other master cannot offer','POST',f'/api/waitlist/{wid}/offer',404,{'appointmentTime':str(waitday)+'T16:00:00'},other)
+check('Master offers time','POST',f'/api/waitlist/{wid}/offer',200,{'appointmentTime':str(waitday)+'T16:00:00'},master)
+check('Other client cannot accept','POST',f'/api/waitlist/{wid}/accept',404,{},two)
+check('Client accepts offer','POST',f'/api/waitlist/{wid}/accept',200,{},one)
+check('Repeated acceptance denied','POST',f'/api/waitlist/{wid}/accept',409,{},one)
+im=Image.new('RGB',(480,480),'#f5eee4');draw=ImageDraw.Draw(im)
+draw.line([(240,405),(240,170)],fill='#242128',width=4)
+for y in [210,260,310]:draw.ellipse((140,y-30,240,y+15),outline='#242128',width=4);draw.ellipse((240,y-50,340,y-5),outline='#242128',width=4)
+for box in [(190,75,290,175),(140,110,240,210),(240,110,340,210)]:draw.ellipse(box,outline='#242128',width=4)
+fixture=ROOT/'work/test-sketch.png';im.save(fixture)
+sk=check('Master uploads PNG','POST','/api/sketches?title='+urllib.parse.quote('Учебный эскиз — ботаника'),200,token=master,raw=fixture.read_bytes(),content='image/png');skid=sk.get('id',0)
+image=check('Authenticated image read','GET',f'/api/sketches/{skid}/image',200,token=one)
+assertion('Image stored as normalized PNG',isinstance(image,bytes) and image.startswith(b'\x89PNG'),'Signature and real bytes')
+check('Other master cannot delete image','DELETE',f'/api/sketches/{skid}',404,token=other)
+check('Client cannot upload image','POST','/api/sketches?title=bad',403,token=one,raw=fixture.read_bytes(),content='image/png')
+check('Fake PNG rejected','POST','/api/sketches?title=invalid',400,token=master,raw=b'not an image',content='image/png')
+salons=check('Public demo salon map data','GET','/api/public/salons',200)
+assertion('Map points are clearly demo',len(salons)==2 and all(r['demo'] for r in salons),'Engels and Saratov')
+check('Latitude outside Mercator range rejected','PUT','/api/admin/salons/1',400,dict(name='Demo',city='Энгельс',address='Demo',latitude=90,longitude=46,demo=True),admin)
+username='security_'+secrets.token_hex(3);password=secrets.token_urlsafe(16)
+check('Prepare lockout account','POST','/api/auth/register',201,dict(username=username,password=password,fullName='Учебная проверка блокировки',phone='+7999'+''.join(str(secrets.randbelow(10)) for _ in range(7)),email=''))
+_,session=req('POST','/api/auth/login',dict(username=username,password=password));oldtoken=session.get('token')
+codes=[req('POST','/api/auth/login',dict(username=username,password='incorrect-password'))[0] for _ in range(5)]
+assertion('Five failed attempts block account',codes==[401,401,401,401,429],codes)
+check('Correct password cannot bypass lock','POST','/api/auth/login',429,dict(username=username,password=password))
+check('Lock revokes existing sessions','GET','/api/me',401,token=oldtoken)
+results=ROOT/'work/api-results.json';results.write_text(json.dumps(checks,ensure_ascii=False,indent=2),encoding='utf-8')
+(ROOT/'work/qa-created.json').write_text(json.dumps({'appointmentId':aid,'waitlistId':wid,'sketchId':skid,'day':str(day),'waitDay':str(waitday)},indent=2),encoding='utf-8')
+print(json.dumps({'total':len(checks),'pass':sum(r['status']=='Pass' for r in checks),'fail':sum(r['status']=='Fail' for r in checks)}))

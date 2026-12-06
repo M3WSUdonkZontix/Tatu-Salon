@@ -1,0 +1,74 @@
+{
+  "users": {
+    "rows": 6,
+    "sourceSha256": "2dd9a5c27f397f5a72987dbd225bf35ef9d8c44d704664b3f9e8e099c0909aee",
+    "restoredSha256": "2dd9a5c27f397f5a72987dbd225bf35ef9d8c44d704664b3f9e8e099c0909aee",
+    "equal": true
+  },
+  "clients": {
+    "rows": 3,
+    "sourceSha256": "3e514a72bbf9217bdd02d4f73e220c6af6c53e64c658b5fab6f6bef4a1c50d7a",
+    "restoredSha256": "3e514a72bbf9217bdd02d4f73e220c6af6c53e64c658b5fab6f6bef4a1c50d7a",
+    "equal": true
+  },
+  "masters": {
+    "rows": 2,
+    "sourceSha256": "49b9ece6fc59b91d881452c23d3fdf5e896601b77041d0210b41b017b8fac567",
+    "restoredSha256": "49b9ece6fc59b91d881452c23d3fdf5e896601b77041d0210b41b017b8fac567",
+    "equal": true
+  },
+  "salons": {
+    "rows": 2,
+    "sourceSha256": "4c6c43320afb0cae8b311a4f03eb16b6d9a1d95ca7430e5204bf4855846729ed",
+    "restoredSha256": "4c6c43320afb0cae8b311a4f03eb16b6d9a1d95ca7430e5204bf4855846729ed",
+    "equal": true
+  },
+  "service_categories": {
+    "rows": 3,
+    "sourceSha256": "315c13e4d66988fd91534c7ec1c0b3a8d19d2b3c0317822942f26b043601da34",
+    "restoredSha256": "315c13e4d66988fd91534c7ec1c0b3a8d19d2b3c0317822942f26b043601da34",
+    "equal": true
+  },
+  "services": {
+    "rows": 6,
+    "sourceSha256": "b0d4920e4e26358811a848305fd6afc850ebb05ab5dd66ac522b23a0f84b8abf",
+    "restoredSha256": "b0d4920e4e26358811a848305fd6afc850ebb05ab5dd66ac522b23a0f84b8abf",
+    "equal": true
+  },
+  "appointments": {
+    "rows": 5,
+    "sourceSha256": "5da4386187183e85f41404baa39ad84e609b4f4a22981023ffefb882a35e8161",
+    "restoredSha256": "5da4386187183e85f41404baa39ad84e609b4f4a22981023ffefb882a35e8161",
+    "equal": true
+  },
+  "appointment_status_history": {
+    "rows": 7,
+    "sourceSha256": "d727cf84353233fc21e747497f84c56ee8b2999bc0e265c21427a4fe4b0e3abb",
+    "restoredSha256": "d727cf84353233fc21e747497f84c56ee8b2999bc0e265c21427a4fe4b0e3abb",
+    "equal": true
+  },
+  "sketches": {
+    "rows": 1,
+    "sourceSha256": "b62eed54d7a185f27e37abb71302b48c22c294c3d14e3797f37c4ad068cc85b4",
+    "restoredSha256": "b62eed54d7a185f27e37abb71302b48c22c294c3d14e3797f37c4ad068cc85b4",
+    "equal": true
+  },
+  "reviews": {
+    "rows": 1,
+    "sourceSha256": "e9e4ca5700661e55963413e4bce431628b7cb82d4f0df37c32ade3c96ae55d07",
+    "restoredSha256": "e9e4ca5700661e55963413e4bce431628b7cb82d4f0df37c32ade3c96ae55d07",
+    "equal": true
+  },
+  "waitlist_entries": {
+    "rows": 1,
+    "sourceSha256": "4119637646978ec6c8fdfaccff15156a7b99eb4fb8dd407066f377f40ae94b40",
+    "restoredSha256": "4119637646978ec6c8fdfaccff15156a7b99eb4fb8dd407066f377f40ae94b40",
+    "equal": true
+  },
+  "security_events": {
+    "rows": 11,
+    "sourceSha256": "d6828d623f257eba363085cc683d78923328500fa0057eee9f0dce3770a9a761",
+    "restoredSha256": "d6828d623f257eba363085cc683d78923328500fa0057eee9f0dce3770a9a761",
+    "equal": true
+  }
+}

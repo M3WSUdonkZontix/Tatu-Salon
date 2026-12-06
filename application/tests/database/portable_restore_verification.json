@@ -1,0 +1,62 @@
+{
+  "users": {
+    "rows": 6,
+    "sha256": "2dd9a5c27f397f5a72987dbd225bf35ef9d8c44d704664b3f9e8e099c0909aee",
+    "equalToOriginalDump": true
+  },
+  "clients": {
+    "rows": 3,
+    "sha256": "3e514a72bbf9217bdd02d4f73e220c6af6c53e64c658b5fab6f6bef4a1c50d7a",
+    "equalToOriginalDump": true
+  },
+  "masters": {
+    "rows": 2,
+    "sha256": "49b9ece6fc59b91d881452c23d3fdf5e896601b77041d0210b41b017b8fac567",
+    "equalToOriginalDump": true
+  },
+  "salons": {
+    "rows": 2,
+    "sha256": "4c6c43320afb0cae8b311a4f03eb16b6d9a1d95ca7430e5204bf4855846729ed",
+    "equalToOriginalDump": true
+  },
+  "service_categories": {
+    "rows": 3,
+    "sha256": "315c13e4d66988fd91534c7ec1c0b3a8d19d2b3c0317822942f26b043601da34",
+    "equalToOriginalDump": true
+  },
+  "services": {
+    "rows": 6,
+    "sha256": "b0d4920e4e26358811a848305fd6afc850ebb05ab5dd66ac522b23a0f84b8abf",
+    "equalToOriginalDump": true
+  },
+  "appointments": {
+    "rows": 5,
+    "sha256": "5da4386187183e85f41404baa39ad84e609b4f4a22981023ffefb882a35e8161",
+    "equalToOriginalDump": true
+  },
+  "appointment_status_history": {
+    "rows": 7,
+    "sha256": "d727cf84353233fc21e747497f84c56ee8b2999bc0e265c21427a4fe4b0e3abb",
+    "equalToOriginalDump": true
+  },
+  "sketches": {
+    "rows": 1,
+    "sha256": "b62eed54d7a185f27e37abb71302b48c22c294c3d14e3797f37c4ad068cc85b4",
+    "equalToOriginalDump": true
+  },
+  "reviews": {
+    "rows": 1,
+    "sha256": "e9e4ca5700661e55963413e4bce431628b7cb82d4f0df37c32ade3c96ae55d07",
+    "equalToOriginalDump": true
+  },
+  "waitlist_entries": {
+    "rows": 1,
+    "sha256": "4119637646978ec6c8fdfaccff15156a7b99eb4fb8dd407066f377f40ae94b40",
+    "equalToOriginalDump": true
+  },
+  "security_events": {
+    "rows": 11,
+    "sha256": "d6828d623f257eba363085cc683d78923328500fa0057eee9f0dce3770a9a761",
+    "equalToOriginalDump": true
+  }
+}

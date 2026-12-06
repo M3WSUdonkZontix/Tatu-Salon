@@ -1,0 +1,63 @@
+﻿PSQL — фрагмент фактического журнала
+
+SYNTAX ERROR: expected 42601'
+SYNTAX ERROR: expected 42601
+SELECT FROM services WHERE;
+psql:C:/Users/vika7/Documents/Codex/2026-12-01/new-chat-3/outputs/Anna_Losevskaya_ISP31/database/setup/practice_checks.sql:29: ERROR:  42601: syntax error at or near ";"
+LINE 1: SELECT FROM services WHERE;
+                                  ^
+LOCATION:  scanner_yyerror, scan.l:1240
+\echo 'CONSTRAINT ERRORS'
+CONSTRAINT ERRORS
+BEGIN;
+BEGIN
+INSERT INTO service_categories(name) VALUES(NULL);
+psql:C:/Users/vika7/Documents/Codex/2026-12-01/new-chat-3/outputs/Anna_Losevskaya_ISP31/database/setup/practice_checks.sql:32: ERROR:  23502: null value in column "name" of relation "service_categories" violates not-null constraint
+DETAIL:  Failing row contains (5, null).
+SCHEMA NAME:  public
+TABLE NAME:  service_categories
+COLUMN NAME:  name
+LOCATION:  ReportNotNullViolationError, execMain.c:2219
+ROLLBACK;
+ROLLBACK
+BEGIN;
+BEGIN
+INSERT INTO service_categories(name) VALUES(repeat('x',81));
+psql:C:/Users/vika7/Documents/Codex/2026-12-01/new-chat-3/outputs/Anna_Losevskaya_ISP31/database/setup/practice_checks.sql:35: ERROR:  22001: value too long for type character varying(80)
+LOCATION:  varchar, varchar.c:640
+ROLLBACK;
+ROLLBACK
+BEGIN;
+BEGIN
+INSERT INTO services(category_id,name,base_price,complexity,duration_minutes) VALUES(999999,'FK test',1000,1,30);
+psql:C:/Users/vika7/Documents/Codex/2026-12-01/new-chat-3/outputs/Anna_Losevskaya_ISP31/database/setup/practice_checks.sql:38: ERROR:  23503: insert or update on table "services" violates foreign key constraint "services_category_id_fkey"
+DETAIL:  Key (category_id)=(999999) is not present in table "service_categories".
+SCHEMA NAME:  public
+TABLE NAME:  services
+CONSTRAINT NAME:  services_category_id_fkey
+LOCATION:  ri_ReportViolation, ri_triggers.c:2783
+ROLLBACK;
+ROLLBACK
+BEGIN;
+BEGIN
+INSERT INTO services(category_id,name,base_price,complexity,duration_minutes) VALUES(1,'CHECK test',-1,1,30);
+psql:C:/Users/vika7/Documents/Codex/2026-12-01/new-chat-3/outputs/Anna_Losevskaya_ISP31/database/setup/practice_checks.sql:41: ERROR:  23514: new row for relation "services" violates check constraint "services_base_price_check"
+DETAIL:  Failing row contains (9, 1, CHECK test, -1.00, 1, 30, t).
+SCHEMA NAME:  public
+TABLE NAME:  services
+CONSTRAINT NAME:  services_base_price_check
+LOCATION:  ExecConstraints, execMain.c:2081
+ROLLBACK;
+ROLLBACK
+BEGIN;
+BEGIN
+INSERT INTO service_categories(name) SELECT name FROM service_categories LIMIT 1;
+psql:C:/Users/vika7/Documents/Codex/2026-12-01/new-chat-3/outputs/Anna_Losevskaya_ISP31/database/setup/practice_checks.sql:44: ERROR:  23505: duplicate key value violates unique constraint "service_categories_name_key"
+DETAIL:  Key (name)=(Татуировка) already exists.
+SCHEMA NAME:  public
+TABLE NAME:  service_categories
+CONSTRAINT NAME:  service_categories_name_key
+LOCATION:  _bt_check_unique, nbtinsert.c:673
+ROLLBACK;
+ROLLBACK
+\echo '

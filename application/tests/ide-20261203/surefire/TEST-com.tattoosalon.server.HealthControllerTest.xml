@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.tattoosalon.server.HealthControllerTest" time="1.027" tests="2" errors="0" skipped="0" failures="0" flakes="0">
+  <testcase name="unknownRouteDoesNotPretendToBeImplemented" classname="com.tattoosalon.server.HealthControllerTest" time="0.009">
+    <system-out>2026-12-03T02:50:09.489+04:00  INFO 18380 --- [tattoo-salon] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.tattoosalon.server.HealthControllerTest]: HealthControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T02:50:09.494+04:00  INFO 18380 --- [tattoo-salon] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.tattoosalon.server.SalonServerApplication for test class com.tattoosalon.server.HealthControllerTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.16)
+
+2026-12-03T02:50:09.536+04:00  INFO 18380 --- [tattoo-salon] [           main] c.t.server.HealthControllerTest          : Starting HealthControllerTest using Java 21.0.13.1 with PID 18380 (started by vika7 in C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-server)
+2026-12-03T02:50:09.536+04:00  INFO 18380 --- [tattoo-salon] [           main] c.t.server.HealthControllerTest          : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T02:50:09.848+04:00  INFO 18380 --- [tattoo-salon] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-03T02:50:09.902+04:00  INFO 18380 --- [tattoo-salon] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@578198d9
+2026-12-03T02:50:09.903+04:00  INFO 18380 --- [tattoo-salon] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-03T02:50:09.905+04:00  INFO 18380 --- [tattoo-salon] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://127.0.0.1:15432/tattoo_salon (PostgreSQL 18.6)
+2026-12-03T02:50:09.931+04:00  INFO 18380 --- [tattoo-salon] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 2 migrations (execution time 00:00.007s)
+2026-12-03T02:50:09.986+04:00  INFO 18380 --- [tattoo-salon] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 2
+2026-12-03T02:50:09.986+04:00  INFO 18380 --- [tattoo-salon] [           main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-12-03T02:50:10.406+04:00  INFO 18380 --- [tattoo-salon] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T02:50:10.407+04:00  INFO 18380 --- [tattoo-salon] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T02:50:10.407+04:00  INFO 18380 --- [tattoo-salon] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-03T02:50:10.414+04:00  INFO 18380 --- [tattoo-salon] [           main] c.t.server.HealthControllerTest          : Started HealthControllerTest in 0.914 seconds (process running for 8.165)
+</system-out>
+  </testcase>
+  <testcase name="healthReportsOnlyTheImplementedStage" classname="com.tattoosalon.server.HealthControllerTest" time="0.083"/>
+</testsuite>

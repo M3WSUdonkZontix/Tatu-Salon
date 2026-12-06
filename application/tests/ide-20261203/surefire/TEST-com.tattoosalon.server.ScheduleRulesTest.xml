@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.tattoosalon.server.ScheduleRulesTest" time="0.09" tests="12" errors="0" skipped="0" failures="0" flakes="0">
+  <testcase name="containedIntervalIsAnOverlap" classname="com.tattoosalon.server.ScheduleRulesTest" time="0.008"/>
+  <testcase name="todayCannotBeBooked" classname="com.tattoosalon.server.ScheduleRulesTest" time="0.003"/>
+  <testcase name="closingBoundaryIsAllowed" classname="com.tattoosalon.server.ScheduleRulesTest" time="0.002"/>
+  <testcase name="rejectsInvalidSlots(String, int)[1]" classname="com.tattoosalon.server.ScheduleRulesTest" time="0.014"/>
+  <testcase name="rejectsInvalidSlots(String, int)[2]" classname="com.tattoosalon.server.ScheduleRulesTest" time="0.001"/>
+  <testcase name="rejectsInvalidSlots(String, int)[3]" classname="com.tattoosalon.server.ScheduleRulesTest" time="0.001"/>
+  <testcase name="rejectsInvalidSlots(String, int)[4]" classname="com.tattoosalon.server.ScheduleRulesTest" time="0.001"/>
+  <testcase name="rejectsInvalidSlots(String, int)[5]" classname="com.tattoosalon.server.ScheduleRulesTest" time="0.001"/>
+  <testcase name="rejectsInvalidSlots(String, int)[6]" classname="com.tattoosalon.server.ScheduleRulesTest" time="0.001"/>
+  <testcase name="adjacentIntervalsAreNotAnOverlap" classname="com.tattoosalon.server.ScheduleRulesTest" time="0.002"/>
+  <testcase name="overlapIncludesTheWholeServiceDuration" classname="com.tattoosalon.server.ScheduleRulesTest" time="0.0"/>
+  <testcase name="secondsMustNotBeHiddenInTheInterval" classname="com.tattoosalon.server.ScheduleRulesTest" time="0.001"/>
+</testsuite>

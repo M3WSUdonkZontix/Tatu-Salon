@@ -1,0 +1,15 @@
+﻿MAVEN VERIFY — фактический прогон, 01.12.2026
+Java 21 / PostgreSQL 18.6
+
+com.tattoosalon.client.ApiClientTest
+Tests: 4; failures: 0; errors: 0; skipped: 0
+com.tattoosalon.server.DatabaseResilienceTest
+Tests: 5; failures: 0; errors: 0; skipped: 0
+com.tattoosalon.server.HealthControllerTest
+Tests: 2; failures: 0; errors: 0; skipped: 0
+com.tattoosalon.server.ScheduleRulesTest
+Tests: 12; failures: 0; errors: 0; skipped: 0
+
+23 tests, 0 failures, 0 errors, 0 skipped
+API: 61 / 61 Pass
+Полные XML и журнал находятся в application/tests.

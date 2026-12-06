@@ -1,0 +1,3 @@
+Broken adjacency: true
+Fixed adjacency: false
+Exit code: 0

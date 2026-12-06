@@ -1,0 +1,28 @@
+﻿CHECKSTYLE — результаты выбранных правил
+
+До исправления:
+{
+  "tattoo-client": {
+    "files": 13,
+    "issues": 1897
+  },
+  "tattoo-server": {
+    "files": 16,
+    "issues": 897
+  }
+}
+
+После исправления (кэш удалён):
+{
+  "tattoo-client": {
+    "files": 15,
+    "issues": 0
+  },
+  "tattoo-server": {
+    "files": 19,
+    "issues": 0
+  }
+}
+
+Конфигурация: application/source/config/checkstyle.xml
+XML полного прогона сохранены рядом с данным протоколом.

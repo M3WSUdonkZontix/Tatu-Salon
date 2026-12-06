@@ -1,0 +1,21 @@
+﻿PG_DUMP / PG_RESTORE — фактическая проверка
+
+Отдельная БД: tattoo_salon_restored
+Схема public была пустой; повторный restore успешен.
+
+users: 6 rows, SHA-256 equal=True
+clients: 3 rows, SHA-256 equal=True
+masters: 2 rows, SHA-256 equal=True
+salons: 2 rows, SHA-256 equal=True
+service_categories: 3 rows, SHA-256 equal=True
+services: 6 rows, SHA-256 equal=True
+appointments: 5 rows, SHA-256 equal=True
+appointment_status_history: 7 rows, SHA-256 equal=True
+sketches: 1 rows, SHA-256 equal=True
+reviews: 1 rows, SHA-256 equal=True
+waitlist_entries: 1 rows, SHA-256 equal=True
+security_events: 11 rows, SHA-256 equal=True
+
+Роли без паролей: database/backup/globals.sql
+Права объектов: database/backup/schema_with_acl.sql
+Полные контрольные суммы: restore_verification.json

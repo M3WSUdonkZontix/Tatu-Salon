@@ -1,0 +1,60 @@
+﻿Initializing jdb ...
+> 
+[jdb command] stop at OverlapDebug:17
+Deferring breakpoint OverlapDebug:17.
+It will be set after the class is loaded.
+> 
+[jdb command] watch all OverlapDebug.overlap
+Deferring watch accesses of OverlapDebug.overlap.
+It will be set after the class is loaded.
+Deferring watch modification of OverlapDebug.overlap.
+It will be set after the class is loaded.
+> 
+[jdb command] run
+run OverlapDebug
+Set uncaught java.lang.Throwable
+Set deferred uncaught java.lang.Throwable
+> 
+VM Started: Set deferred watch modification of OverlapDebug.overlap
+Set deferred watch accesses of OverlapDebug.overlap
+Set deferred breakpoint OverlapDebug:17
+
+Breakpoint hit: "thread=main", OverlapDebug.main(), line=17 bci=29
+
+main[1] 
+[jdb command] locals
+Method arguments:
+args = instance of java.lang.String[0] (id=534)
+Local variables:
+a = instance of java.time.LocalTime(id=535)
+b = instance of java.time.LocalTime(id=536)
+c = instance of java.time.LocalTime(id=536)
+d = instance of java.time.LocalTime(id=537)
+main[1] 
+[jdb command] print b.equals(c)
+ b.equals(c) = true
+main[1] 
+[jdb command] print OverlapDebug.broken(a,b,c,d)
+ OverlapDebug.broken(a,b,c,d) = true
+main[1] 
+[jdb command] next
+> 
+Field (OverlapDebug.overlap) is false, will be true: "thread=main", OverlapDebug.main(), line=17 bci=37
+
+main[1] 
+[jdb command] print OverlapDebug.overlap
+ OverlapDebug.overlap = false
+main[1] 
+[jdb command] cont
+> 
+Step completed: "thread=main", OverlapDebug.main(), line=18 bci=40
+
+main[1] 
+[jdb command] cont
+> 
+Field (OverlapDebug.overlap) access encountered: "thread=main", OverlapDebug.main(), line=18 bci=43
+
+main[1] 
+[jdb command] quit
+Broken adjacency: true
+Fixed adjacency: false

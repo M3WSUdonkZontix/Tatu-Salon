@@ -1,0 +1,1 @@
+{"phase":"restart","health":{"databaseReady":true,"version":"1.0.0","status":"UP","businessFeaturesReady":true},"masters":2,"services":6,"persistentLogin":"CLIENT","demoAccountsFile":true}

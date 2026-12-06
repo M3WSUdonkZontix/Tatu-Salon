@@ -1,0 +1,50 @@
+﻿PSQL — фрагмент фактического журнала
+
+ROLE INHERITANCE'
+ROLE INHERITANCE
+SELECT pg_has_role('anna_practice_manager','anna_practice_reader','MEMBER') AS inherited_membership;
+ inherited_membership 
+----------------------
+ t
+(1 row)
+
+GRANT UPDATE(base_price) ON services TO anna_practice_editor;
+GRANT
+SET ROLE anna_practice_editor;
+SET
+UPDATE services SET base_price=base_price WHERE id=1;
+UPDATE 1
+RESET ROLE;
+RESET
+REVOKE UPDATE(base_price) ON services FROM anna_practice_editor;
+REVOKE
+SET ROLE anna_practice_editor;
+SET
+\echo 'EXPECTED SQLSTATE 42501: price is no longer writable'
+EXPECTED SQLSTATE 42501: price is no longer writable
+UPDATE services SET base_price=base_price WHERE id=1;
+psql:C:/Users/vika7/Documents/Codex/2026-12-01/new-chat-3/outputs/Anna_Losevskaya_ISP31/database/setup/practice_checks.sql:14: ERROR:  42501: permission denied for table services
+LOCATION:  aclcheck_error, aclchk.c:2795
+UPDATE services SET name=name WHERE id=1;
+UPDATE 1
+CALL update_service_name(1,'Миниатюра');
+CALL
+RESET ROLE;
+RESET
+SET ROLE anna_practice_reader;
+SET
+\echo 'EXPECTED SQLSTATE 42501: reader cannot execute update procedure'
+EXPECTED SQLSTATE 42501: reader cannot execute update procedure
+CALL update_service_name(1,'Миниатюра');
+psql:C:/Users/vika7/Documents/Codex/2026-12-01/new-chat-3/outputs/Anna_Losevskaya_ISP31/database/setup/practice_checks.sql:20: ERROR:  42501: permission denied for procedure update_service_name
+LOCATION:  aclcheck_error, aclchk.c:2795
+RESET ROLE;
+RESET
+SELECT has_column_privilege('anna_practice_manager','services','base_price','UPDATE') AS inherited_price_update,
+ has_column_privilege('anna_practice_manager','services','name','UPDATE') AS inherited_name_update;
+ inherited_price_update | inherited_name_update 
+------------------------+-----------------------
+ f                      | t
+(1 row)
+
+\echo '

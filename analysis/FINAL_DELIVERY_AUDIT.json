@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-03",
+  "originalFilesUnchanged": 6,
+  "migrationCopiesEqual": true,
+  "releaseManifestFilesVerified": 1998,
+  "finalDocxCount": 3,
+  "privateSecretValuesFound": 0,
+  "scannedEntries": 441,
+  "sourceAndReleaseCorrespondence": [
+    {
+      "module": "tattoo-client",
+      "comparedEntries": 20,
+      "equal": true
+    },
+    {
+      "module": "tattoo-server",
+      "comparedEntries": 47,
+      "equal": true
+    }
+  ]
+}

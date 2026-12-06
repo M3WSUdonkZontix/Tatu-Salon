@@ -1,0 +1,99 @@
+/* Общие стили для всего приложения */
+.root {
+    -fx-font-family: "Segoe UI", "Roboto", sans-serif;
+    -fx-base: #2b2b2b;
+    -fx-background: #1e1e1e;
+    -fx-control-inner-background: #2d2d2d;
+    -fx-text-fill: #e0e0e0;
+}
+
+/* Заголовки окон, вкладок */
+.label {
+    -fx-text-fill: #e0e0e0;
+}
+
+.label-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #d32f2f; /* красный оттенок тату-салона */
+}
+
+/* Кнопки */
+.button {
+    -fx-background-color: #3c3c3c;
+    -fx-text-fill: #ffffff;
+    -fx-border-radius: 3px;
+    -fx-background-radius: 3px;
+    -fx-padding: 6 12 6 12;
+}
+.button:hover {
+    -fx-background-color: #d32f2f;
+    -fx-cursor: hand;
+}
+.button:pressed {
+    -fx-background-color: #b71c1c;
+}
+
+/* Панели ввода (TextField, PasswordField, ComboBox, DatePicker) */
+.text-field, .password-field, .combo-box, .date-picker {
+    -fx-background-color: #3c3c3c;
+    -fx-text-fill: #ffffff;
+    -fx-border-color: #555;
+    -fx-border-radius: 3px;
+}
+.text-field:focused, .password-field:focused, .combo-box:focused {
+    -fx-border-color: #d32f2f;
+}
+
+/* Таблицы */
+.table-view {
+    -fx-background-color: #2d2d2d;
+    -fx-table-cell-border-color: #444;
+    -fx-border-color: #555;
+}
+.table-view .column-header-background {
+    -fx-background-color: #3c3c3c;
+}
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: #3c3c3c;
+    -fx-text-fill: #ffffff;
+}
+.table-row-cell {
+    -fx-background-color: #2d2d2d;
+    -fx-text-fill: #e0e0e0;
+}
+.table-row-cell:odd {
+    -fx-background-color: #353535;
+}
+.table-row-cell:selected {
+    -fx-background-color: #d32f2f;
+}
+
+/* Вкладки (TabPane) */
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #1e1e1e;
+}
+.tab {
+    -fx-background-color: #3c3c3c;
+    -fx-text-fill: #e0e0e0;
+}
+.tab:selected {
+    -fx-background-color: #d32f2f;
+}
+.tab .tab-label {
+    -fx-text-fill: #e0e0e0;
+}
+.tab:selected .tab-label {
+    -fx-text-fill: #ffffff;
+}
+
+/* Диалоговые окна (Alert) */
+.dialog-pane {
+    -fx-background-color: #2d2d2d;
+}
+.dialog-pane .label {
+    -fx-text-fill: #e0e0e0;
+}
+.dialog-pane .button {
+    -fx-background-color: #3c3c3c;
+}

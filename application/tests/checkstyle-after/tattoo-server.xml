@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="10.21.1">
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-server\src\main\java\com\tattoosalon\server\BootstrapAdmin.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-server\src\main\java\com\tattoosalon\server\db\DatabaseManager.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-server\src\main\java\com\tattoosalon\server\DemoData.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-server\src\main\java\com\tattoosalon\server\HealthController.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-server\src\main\java\com\tattoosalon\server\model\Requests.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-server\src\main\java\com\tattoosalon\server\SalonServerApplication.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-server\src\main\java\com\tattoosalon\server\security\ApiAuthenticationFilter.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-server\src\main\java\com\tattoosalon\server\security\AuthService.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-server\src\main\java\com\tattoosalon\server\security\SessionUser.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-server\src\main\java\com\tattoosalon\server\service\SalonService.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-server\src\main\java\com\tattoosalon\server\service\ScheduleRules.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-server\src\main\java\com\tattoosalon\server\web\ApiController.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-server\src\main\java\com\tattoosalon\server\web\ErrorHandler.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-server\src\main\java\com\tattoosalon\server\web\MapController.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-server\src\main\java\com\tattoosalon\server\web\SketchController.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-server\src\test\java\com\tattoosalon\server\DatabaseResilienceTest.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-server\src\test\java\com\tattoosalon\server\HealthControllerTest.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-server\src\test\java\com\tattoosalon\server\ScheduleRulesTest.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-server\src\main\resources\application.properties">
+</file>
+</checkstyle>

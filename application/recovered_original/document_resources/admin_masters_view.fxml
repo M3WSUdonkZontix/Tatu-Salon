@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10"
+      xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.tattoosalon.controllers.AdminMastersController"
+      stylesheets="@/css/style.css">
+    <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+    <Label text="Управление мастерами" style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+    <TableView fx:id="mastersTable">
+        <columns>
+            <TableColumn fx:id="nameColumn" text="ФИО" prefWidth="180"/>
+            <TableColumn fx:id="specColumn" text="Специализация" prefWidth="150"/>
+            <TableColumn fx:id="expColumn" text="Опыт" prefWidth="80"/>
+            <TableColumn fx:id="phoneColumn" text="Телефон" prefWidth="120"/>
+        </columns>
+    </TableView>
+    <HBox spacing="10">
+        <Button text="Добавить мастера" onAction="#showAddDialog"/>
+        <Button text="Редактировать" onAction="#editMaster"/>
+        <Button text="Удалить" onAction="#deleteMaster"/>
+    </HBox>
+</VBox>

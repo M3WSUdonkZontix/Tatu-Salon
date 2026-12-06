@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="10.21.1">
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-client\src\main\java\com\tattoosalon\client\api\ApiClient.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-client\src\main\java\com\tattoosalon\client\Launcher.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-client\src\main\java\com\tattoosalon\client\LocalBootstrap.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-client\src\main\java\com\tattoosalon\client\MainApp.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-client\src\main\java\com\tattoosalon\client\ui\AppointmentsView.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-client\src\main\java\com\tattoosalon\client\ui\BookingView.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-client\src\main\java\com\tattoosalon\client\ui\CalendarView.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-client\src\main\java\com\tattoosalon\client\ui\CatalogView.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-client\src\main\java\com\tattoosalon\client\ui\MapView.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-client\src\main\java\com\tattoosalon\client\ui\PortfolioView.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-client\src\main\java\com\tattoosalon\client\ui\ScreenContext.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-client\src\main\java\com\tattoosalon\client\ui\Ui.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-client\src\main\java\com\tattoosalon\client\ui\WaitlistView.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-client\src\test\java\com\tattoosalon\client\ApiClientTest.java">
+</file>
+<file name="C:\Users\vika7\Documents\Codex\2026-12-01\new-chat-3\outputs\Anna_Losevskaya_ISP31\application\source\tattoo-client\src\test\java\com\tattoosalon\client\QaLauncher.java">
+</file>
+</checkstyle>

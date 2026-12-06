@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10"
+      xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.tattoosalon.controllers.AdminServicesController"
+      stylesheets="@/css/style.css">
+    <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+
+    <Label text="Управление услугами" style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+
+    <TableView fx:id="servicesTable">
+        <columns>
+            <TableColumn fx:id="nameColumn" text="Название" prefWidth="200"/>
+            <TableColumn fx:id="priceColumn" text="Цена (руб)" prefWidth="120"/>
+            <TableColumn fx:id="complexityColumn" text="Сложность (1-5)" prefWidth="120"/>
+            <TableColumn fx:id="durationColumn" text="Длительность (ч)" prefWidth="120"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="10">
+        <Button text="Добавить" onAction="#showAddDialog"/>
+        <Button text="Редактировать" onAction="#editService"/>
+        <Button text="Удалить" onAction="#deleteService"/>
+        <Button text="Обновить" onAction="#refresh"/>
+    </HBox>
+</VBox>

@@ -1,0 +1,10 @@
+﻿ПЕРЕНОСИМЫЙ КОМПЛЕКТ — фактические прогоны
+
+Первый запуск:
+{"phase":"first","health":{"businessFeaturesReady":true,"databaseReady":true,"version":"1.0.0","status":"UP"},"masters":2,"services":6,"persistentLogin":"CLIENT","demoAccountsFile":true}
+
+Повторный запуск:
+{"phase":"restart","health":{"databaseReady":true,"version":"1.0.0","status":"UP","businessFeaturesReady":true},"masters":2,"services":6,"persistentLogin":"CLIENT","demoAccountsFile":true}
+
+EXE запускается с собственной Java Runtime.
+Включены jdk.jsobject и jdk.xml.dom для JavaFX WebView.

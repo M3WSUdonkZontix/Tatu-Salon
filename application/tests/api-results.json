@@ -1,0 +1,762 @@
+[
+  {
+    "name": "Live PostgreSQL health",
+    "method": "GET",
+    "path": "/api/health",
+    "expected": 200,
+    "actual": 200,
+    "status": "Pass",
+    "result": {
+      "databaseReady": true,
+      "businessFeaturesReady": true,
+      "status": "UP",
+      "version": "1.0.0"
+    }
+  },
+  {
+    "name": "Anonymous appointment request",
+    "method": "GET",
+    "path": "/api/appointments?from=2026-12-01&to=2026-12-06",
+    "expected": 401,
+    "actual": 401,
+    "status": "Pass",
+    "result": {
+      "message": "Требуется вход в систему"
+    }
+  },
+  {
+    "name": "Client identity",
+    "method": "GET",
+    "path": "/api/me",
+    "expected": 200,
+    "actual": 200,
+    "status": "Pass",
+    "result": {
+      "id": 4,
+      "username": "client_one",
+      "role": "CLIENT",
+      "clientId": 1,
+      "masterId": null,
+      "fullName": "Учебный клиент Анна"
+    }
+  },
+  {
+    "name": "Duplicate username rollback",
+    "method": "POST",
+    "path": "/api/auth/register",
+    "expected": 409,
+    "actual": 409,
+    "status": "Pass",
+    "result": {
+      "message": "Данные уже существуют, нарушают ограничения или связаны с другими записями",
+      "status": 409
+    }
+  },
+  {
+    "name": "Registration validation",
+    "method": "POST",
+    "path": "/api/auth/register",
+    "expected": 400,
+    "actual": 400,
+    "status": "Pass",
+    "result": {
+      "message": "Проверьте обязательные поля, формат и допустимые значения",
+      "status": 400
+    }
+  },
+  {
+    "name": "SQL injection rejected",
+    "method": "POST",
+    "path": "/api/auth/login",
+    "expected": 401,
+    "actual": 401,
+    "status": "Pass",
+    "result": {
+      "message": "Неверный логин или пароль",
+      "status": 401
+    }
+  },
+  {
+    "name": "Foreign admin operation forbidden",
+    "method": "POST",
+    "path": "/api/admin/categories",
+    "expected": 403,
+    "actual": 403,
+    "status": "Pass",
+    "result": {
+      "message": "Действие доступно администратору",
+      "status": 403
+    }
+  },
+  {
+    "name": "Master search",
+    "method": "GET",
+    "path": "/api/masters?search=%D0%AD%D0%BD%D0%B3%D0%B5%D0%BB%D1%8C%D1%81",
+    "expected": 200,
+    "actual": 200,
+    "status": "Pass",
+    "result": "response received"
+  },
+  {
+    "name": "Master search has one result",
+    "expected": true,
+    "actual": true,
+    "status": "Pass",
+    "result": "Search by display name"
+  },
+  {
+    "name": "Service categories filter",
+    "method": "GET",
+    "path": "/api/services?categoryId=2",
+    "expected": 200,
+    "actual": 200,
+    "status": "Pass",
+    "result": "response received"
+  },
+  {
+    "name": "Service filter returns requested category",
+    "expected": true,
+    "actual": true,
+    "status": "Pass",
+    "result": "Category 2"
+  },
+  {
+    "name": "Book a session",
+    "method": "POST",
+    "path": "/api/appointments",
+    "expected": 201,
+    "actual": 201,
+    "status": "Pass",
+    "result": {
+      "id": 1,
+      "clientId": 1,
+      "masterId": 1,
+      "serviceId": 1,
+      "appointmentTime": "2026-12-06T10:00",
+      "endTime": "2026-12-06T11:00",
+      "status": "CONFIRMED",
+      "finalPrice": 3500.0,
+      "archived": false,
+      "createdAt": "2026-12-01T04:05:49.581604",
+      "clientName": "Учебный клиент Анна",
+      "masterName": "Демо-мастер Энгельс",
+      "serviceName": "Миниатюра",
+      "city": "Энгельс"
+    }
+  },
+  {
+    "name": "Overlap across service duration rejected",
+    "method": "POST",
+    "path": "/api/appointments",
+    "expected": 409,
+    "actual": 409,
+    "status": "Pass",
+    "result": {
+      "message": "Выбранное время уже занято. Обновите расписание",
+      "status": 409
+    }
+  },
+  {
+    "name": "Adjacent interval allowed",
+    "method": "POST",
+    "path": "/api/appointments",
+    "expected": 201,
+    "actual": 201,
+    "status": "Pass",
+    "result": {
+      "id": 2,
+      "clientId": 2,
+      "masterId": 1,
+      "serviceId": 2,
+      "appointmentTime": "2026-12-06T11:00",
+      "endTime": "2026-12-06T13:00",
+      "status": "CONFIRMED",
+      "finalPrice": 6500.0,
+      "archived": false,
+      "createdAt": "2026-12-01T04:05:49.616575",
+      "clientName": "Учебный клиент № 2",
+      "masterName": "Демо-мастер Энгельс",
+      "serviceName": "Контурная татуировка",
+      "city": "Энгельс"
+    }
+  },
+  {
+    "name": "Past date rejected",
+    "method": "POST",
+    "path": "/api/appointments",
+    "expected": 400,
+    "actual": 400,
+    "status": "Pass",
+    "result": {
+      "message": "Выберите будущую дату и интервал по 30 минут с 10:00 до 20:00",
+      "status": 400
+    }
+  },
+  {
+    "name": "Closing-time duration rejected",
+    "method": "POST",
+    "path": "/api/appointments",
+    "expected": 400,
+    "actual": 400,
+    "status": "Pass",
+    "result": {
+      "message": "Выберите будущую дату и интервал по 30 минут с 10:00 до 20:00",
+      "status": 400
+    }
+  },
+  {
+    "name": "Foreign client cannot cancel",
+    "method": "PUT",
+    "path": "/api/appointments/1/status",
+    "expected": 404,
+    "actual": 404,
+    "status": "Pass",
+    "result": {
+      "message": "Запись не найдена",
+      "status": 404
+    }
+  },
+  {
+    "name": "Other master cannot finish",
+    "method": "PUT",
+    "path": "/api/appointments/1/status",
+    "expected": 404,
+    "actual": 404,
+    "status": "Pass",
+    "result": {
+      "message": "Запись не найдена",
+      "status": 404
+    }
+  },
+  {
+    "name": "Client cannot finish",
+    "method": "PUT",
+    "path": "/api/appointments/1/status",
+    "expected": 403,
+    "actual": 403,
+    "status": "Pass",
+    "result": {
+      "message": "Клиент может только отменить запись",
+      "status": 403
+    }
+  },
+  {
+    "name": "Private appointment list",
+    "method": "GET",
+    "path": "/api/appointments?from=2026-12-01&to=2026-12-06",
+    "expected": 200,
+    "actual": 200,
+    "status": "Pass",
+    "result": "response received"
+  },
+  {
+    "name": "Client cannot see foreign record",
+    "expected": true,
+    "actual": true,
+    "status": "Pass",
+    "result": "Filtered by authenticated client_id"
+  },
+  {
+    "name": "Review before a visit denied",
+    "method": "POST",
+    "path": "/api/reviews",
+    "expected": 409,
+    "actual": 409,
+    "status": "Pass",
+    "result": {
+      "message": "Отзыв доступен после завершённого посещения",
+      "status": 409
+    }
+  },
+  {
+    "name": "Master finishes own session",
+    "method": "PUT",
+    "path": "/api/appointments/1/status",
+    "expected": 200,
+    "actual": 200,
+    "status": "Pass",
+    "result": {
+      "id": 1,
+      "clientId": 1,
+      "masterId": 1,
+      "serviceId": 1,
+      "appointmentTime": "2026-12-06T10:00",
+      "endTime": "2026-12-06T11:00",
+      "status": "COMPLETED",
+      "finalPrice": 3500.0,
+      "archived": false,
+      "createdAt": "2026-12-01T04:05:49.581604",
+      "clientName": "Учебный клиент Анна",
+      "masterName": "Демо-мастер Энгельс",
+      "serviceName": "Миниатюра",
+      "city": "Энгельс"
+    }
+  },
+  {
+    "name": "Review after completed visit",
+    "method": "POST",
+    "path": "/api/reviews",
+    "expected": 201,
+    "actual": 201,
+    "status": "Pass",
+    "result": {
+      "id": 1
+    }
+  },
+  {
+    "name": "Duplicate review denied",
+    "method": "POST",
+    "path": "/api/reviews",
+    "expected": 409,
+    "actual": 409,
+    "status": "Pass",
+    "result": {
+      "message": "Данные уже существуют, нарушают ограничения или связаны с другими записями",
+      "status": 409
+    }
+  },
+  {
+    "name": "Repeat final status denied",
+    "method": "PUT",
+    "path": "/api/appointments/1/status",
+    "expected": 409,
+    "actual": 409,
+    "status": "Pass",
+    "result": {
+      "message": "Изменить можно только подтверждённую запись",
+      "status": 409
+    }
+  },
+  {
+    "name": "History contains two states",
+    "method": "GET",
+    "path": "/api/history?appointmentId=1",
+    "expected": 200,
+    "actual": 200,
+    "status": "Pass",
+    "result": "response received"
+  },
+  {
+    "name": "Audit trigger records transition",
+    "expected": true,
+    "actual": true,
+    "status": "Pass",
+    "result": "INSERT and UPDATE recorded by database trigger"
+  },
+  {
+    "name": "Archive completed session",
+    "method": "DELETE",
+    "path": "/api/appointments/1",
+    "expected": 200,
+    "actual": 200,
+    "status": "Pass",
+    "result": "binary 0 bytes"
+  },
+  {
+    "name": "History survives archiving",
+    "method": "GET",
+    "path": "/api/history?appointmentId=1",
+    "expected": 200,
+    "actual": 200,
+    "status": "Pass",
+    "result": "response received"
+  },
+  {
+    "name": "Archived history retained",
+    "expected": true,
+    "actual": true,
+    "status": "Pass",
+    "result": "No cascading deletion"
+  },
+  {
+    "name": "Client cancels own session",
+    "method": "PUT",
+    "path": "/api/appointments/2/status",
+    "expected": 200,
+    "actual": 200,
+    "status": "Pass",
+    "result": {
+      "id": 2,
+      "clientId": 2,
+      "masterId": 1,
+      "serviceId": 2,
+      "appointmentTime": "2026-12-06T11:00",
+      "endTime": "2026-12-06T13:00",
+      "status": "CANCELED",
+      "finalPrice": 6500.0,
+      "archived": false,
+      "createdAt": "2026-12-01T04:05:49.616575",
+      "clientName": "Учебный клиент № 2",
+      "masterName": "Демо-мастер Энгельс",
+      "serviceName": "Контурная татуировка",
+      "city": "Энгельс"
+    }
+  },
+  {
+    "name": "Canceled interval can be reused",
+    "method": "POST",
+    "path": "/api/appointments",
+    "expected": 201,
+    "actual": 201,
+    "status": "Pass",
+    "result": {
+      "id": 3,
+      "clientId": 1,
+      "masterId": 1,
+      "serviceId": 1,
+      "appointmentTime": "2026-12-06T11:00",
+      "endTime": "2026-12-06T12:00",
+      "status": "CONFIRMED",
+      "finalPrice": 3500.0,
+      "archived": false,
+      "createdAt": "2026-12-01T04:05:49.884602",
+      "clientName": "Учебный клиент Анна",
+      "masterName": "Демо-мастер Энгельс",
+      "serviceName": "Миниатюра",
+      "city": "Энгельс"
+    }
+  },
+  {
+    "name": "Concurrent booking creates one session",
+    "expected": true,
+    "actual": true,
+    "status": "Pass",
+    "result": [
+      201,
+      409
+    ]
+  },
+  {
+    "name": "Create category",
+    "method": "POST",
+    "path": "/api/admin/categories",
+    "expected": 201,
+    "actual": 201,
+    "status": "Pass",
+    "result": {
+      "id": 4,
+      "name": "QA category"
+    }
+  },
+  {
+    "name": "Create service",
+    "method": "POST",
+    "path": "/api/admin/services",
+    "expected": 201,
+    "actual": 201,
+    "status": "Pass",
+    "result": {
+      "id": 7,
+      "categoryId": 4,
+      "name": "QA service",
+      "basePrice": 1200.0,
+      "complexity": 1,
+      "durationMinutes": 30,
+      "active": true
+    }
+  },
+  {
+    "name": "Category trigger denies deletion with service",
+    "method": "DELETE",
+    "path": "/api/admin/categories/4",
+    "expected": 409,
+    "actual": 409,
+    "status": "Pass",
+    "result": {
+      "message": "Данные уже существуют, нарушают ограничения или связаны с другими записями",
+      "status": 409
+    }
+  },
+  {
+    "name": "Price validation",
+    "method": "POST",
+    "path": "/api/admin/services",
+    "expected": 400,
+    "actual": 400,
+    "status": "Pass",
+    "result": {
+      "message": "Проверьте обязательные поля, формат и допустимые значения",
+      "status": 400
+    }
+  },
+  {
+    "name": "Duration multiple validation",
+    "method": "POST",
+    "path": "/api/admin/services",
+    "expected": 400,
+    "actual": 400,
+    "status": "Pass",
+    "result": {
+      "message": "Длительность должна быть кратна 30 минутам",
+      "status": 400
+    }
+  },
+  {
+    "name": "Delete unused service",
+    "method": "DELETE",
+    "path": "/api/admin/services/7",
+    "expected": 200,
+    "actual": 200,
+    "status": "Pass",
+    "result": "binary 0 bytes"
+  },
+  {
+    "name": "Delete unused category",
+    "method": "DELETE",
+    "path": "/api/admin/categories/4",
+    "expected": 200,
+    "actual": 200,
+    "status": "Pass",
+    "result": "binary 0 bytes"
+  },
+  {
+    "name": "Create waitlist entry",
+    "method": "POST",
+    "path": "/api/waitlist",
+    "expected": 201,
+    "actual": 201,
+    "status": "Pass",
+    "result": {
+      "id": 1,
+      "clientId": 1,
+      "masterId": 1,
+      "serviceId": 1,
+      "preferredDate": "2026-12-07",
+      "status": "WAITING",
+      "offeredTime": null,
+      "appointmentId": null,
+      "createdAt": "2026-12-01T04:05:50.036027"
+    }
+  },
+  {
+    "name": "Duplicate waitlist prevented",
+    "method": "POST",
+    "path": "/api/waitlist",
+    "expected": 409,
+    "actual": 409,
+    "status": "Pass",
+    "result": {
+      "message": "Данные уже существуют, нарушают ограничения или связаны с другими записями",
+      "status": 409
+    }
+  },
+  {
+    "name": "Other master cannot offer",
+    "method": "POST",
+    "path": "/api/waitlist/1/offer",
+    "expected": 404,
+    "actual": 404,
+    "status": "Pass",
+    "result": {
+      "message": "Заявка не найдена",
+      "status": 404
+    }
+  },
+  {
+    "name": "Master offers time",
+    "method": "POST",
+    "path": "/api/waitlist/1/offer",
+    "expected": 200,
+    "actual": 200,
+    "status": "Pass",
+    "result": {
+      "id": 1,
+      "clientId": 1,
+      "masterId": 1,
+      "serviceId": 1,
+      "preferredDate": "2026-12-07",
+      "status": "OFFERED",
+      "offeredTime": "2026-12-07T16:00",
+      "appointmentId": null,
+      "createdAt": "2026-12-01T04:05:50.036027"
+    }
+  },
+  {
+    "name": "Other client cannot accept",
+    "method": "POST",
+    "path": "/api/waitlist/1/accept",
+    "expected": 404,
+    "actual": 404,
+    "status": "Pass",
+    "result": {
+      "message": "Заявка не найдена",
+      "status": 404
+    }
+  },
+  {
+    "name": "Client accepts offer",
+    "method": "POST",
+    "path": "/api/waitlist/1/accept",
+    "expected": 200,
+    "actual": 200,
+    "status": "Pass",
+    "result": {
+      "id": 5,
+      "clientId": 1,
+      "masterId": 1,
+      "serviceId": 1,
+      "appointmentTime": "2026-12-07T16:00",
+      "endTime": "2026-12-07T17:00",
+      "status": "CONFIRMED",
+      "finalPrice": 3500.0,
+      "archived": false,
+      "createdAt": "2026-12-01T04:05:50.101513",
+      "clientName": "Учебный клиент Анна",
+      "masterName": "Демо-мастер Энгельс",
+      "serviceName": "Миниатюра",
+      "city": "Энгельс"
+    }
+  },
+  {
+    "name": "Repeated acceptance denied",
+    "method": "POST",
+    "path": "/api/waitlist/1/accept",
+    "expected": 409,
+    "actual": 409,
+    "status": "Pass",
+    "result": {
+      "message": "Нет активного предложения",
+      "status": 409
+    }
+  },
+  {
+    "name": "Master uploads PNG",
+    "method": "POST",
+    "path": "/api/sketches?title=%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9%20%D1%8D%D1%81%D0%BA%D0%B8%D0%B7%20%E2%80%94%20%D0%B1%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D0%BA%D0%B0",
+    "expected": 200,
+    "actual": 200,
+    "status": "Pass",
+    "result": {
+      "id": 1
+    }
+  },
+  {
+    "name": "Authenticated image read",
+    "method": "GET",
+    "path": "/api/sketches/1/image",
+    "expected": 200,
+    "actual": 200,
+    "status": "Pass",
+    "result": "binary 6012 bytes"
+  },
+  {
+    "name": "Image stored as normalized PNG",
+    "expected": true,
+    "actual": true,
+    "status": "Pass",
+    "result": "Signature and real bytes"
+  },
+  {
+    "name": "Other master cannot delete image",
+    "method": "DELETE",
+    "path": "/api/sketches/1",
+    "expected": 404,
+    "actual": 404,
+    "status": "Pass",
+    "result": {
+      "message": "Эскиз не найден",
+      "status": 404
+    }
+  },
+  {
+    "name": "Client cannot upload image",
+    "method": "POST",
+    "path": "/api/sketches?title=bad",
+    "expected": 403,
+    "actual": 403,
+    "status": "Pass",
+    "result": {
+      "message": "Эскизы добавляет мастер",
+      "status": 403
+    }
+  },
+  {
+    "name": "Fake PNG rejected",
+    "method": "POST",
+    "path": "/api/sketches?title=invalid",
+    "expected": 400,
+    "actual": 400,
+    "status": "Pass",
+    "result": {
+      "message": "Файл не является PNG/JPEG",
+      "status": 400
+    }
+  },
+  {
+    "name": "Public demo salon map data",
+    "method": "GET",
+    "path": "/api/public/salons",
+    "expected": 200,
+    "actual": 200,
+    "status": "Pass",
+    "result": "response received"
+  },
+  {
+    "name": "Map points are clearly demo",
+    "expected": true,
+    "actual": true,
+    "status": "Pass",
+    "result": "Engels and Saratov"
+  },
+  {
+    "name": "Latitude outside Mercator range rejected",
+    "method": "PUT",
+    "path": "/api/admin/salons/1",
+    "expected": 400,
+    "actual": 400,
+    "status": "Pass",
+    "result": {
+      "message": "Координаты вне допустимого диапазона",
+      "status": 400
+    }
+  },
+  {
+    "name": "Prepare lockout account",
+    "method": "POST",
+    "path": "/api/auth/register",
+    "expected": 201,
+    "actual": 201,
+    "status": "Pass",
+    "result": {
+      "username": "security_bb5634",
+      "message": "Учётная запись создана",
+      "id": 7
+    }
+  },
+  {
+    "name": "Five failed attempts block account",
+    "expected": true,
+    "actual": true,
+    "status": "Pass",
+    "result": [
+      401,
+      401,
+      401,
+      401,
+      429
+    ]
+  },
+  {
+    "name": "Correct password cannot bypass lock",
+    "method": "POST",
+    "path": "/api/auth/login",
+    "expected": 429,
+    "actual": 429,
+    "status": "Pass",
+    "result": {
+      "message": "Вход временно заблокирован на 5 минут",
+      "status": 429
+    }
+  },
+  {
+    "name": "Lock revokes existing sessions",
+    "method": "GET",
+    "path": "/api/me",
+    "expected": 401,
+    "actual": 401,
+    "status": "Pass",
+    "result": {
+      "message": "Требуется вход в систему"
+    }
+  }
+]

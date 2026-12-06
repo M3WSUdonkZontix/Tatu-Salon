@@ -1,0 +1,615 @@
+[
+  {
+    "name": "OtchetBDlos.docx",
+    "key": "bd_old",
+    "paragraphs": 999,
+    "tables": 8,
+    "sections": [
+      "<w:sectPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidR=\"009001F4\" w:rsidSect=\"00E554E4\"><w:headerReference w:type=\"default\" r:id=\"rId9\"/><w:footerReference w:type=\"default\" r:id=\"rId10\"/><w:pgSz w:w=\"11906\" w:h=\"16838\"/><w:pgMar w:top=\"1134\" w:right=\"850\" w:bottom=\"1134\" w:left=\"1701\" w:header=\"708\" w:footer=\"708\" w:gutter=\"0\"/><w:cols w:space=\"708\"/><w:titlePg/><w:docGrid w:linePitch=\"360\"/></w:sectPr>",
+      "<w:sectPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidR=\"006C52A4\" w:rsidRPr=\"00966E94\" w:rsidSect=\"009F39A6\"><w:headerReference w:type=\"default\" r:id=\"rId57\"/><w:footerReference w:type=\"even\" r:id=\"rId58\"/><w:footerReference w:type=\"default\" r:id=\"rId59\"/><w:pgSz w:w=\"11906\" w:h=\"16838\"/><w:pgMar w:top=\"1134\" w:right=\"850\" w:bottom=\"1134\" w:left=\"1701\" w:header=\"708\" w:footer=\"708\" w:gutter=\"0\"/><w:pgNumType w:start=\"11\"/><w:cols w:space=\"708\"/><w:docGrid w:linePitch=\"360\"/></w:sectPr>"
+    ],
+    "media": [
+      {
+        "name": "word/media/image22.png",
+        "bytes": 270086
+      },
+      {
+        "name": "word/media/image27.png",
+        "bytes": 214957
+      },
+      {
+        "name": "word/media/image29.png",
+        "bytes": 213130
+      },
+      {
+        "name": "word/media/image28.png",
+        "bytes": 216899
+      },
+      {
+        "name": "word/media/image25.png",
+        "bytes": 273728
+      },
+      {
+        "name": "word/media/image24.png",
+        "bytes": 224257
+      },
+      {
+        "name": "word/media/image23.png",
+        "bytes": 220734
+      },
+      {
+        "name": "word/media/image30.png",
+        "bytes": 195916
+      },
+      {
+        "name": "word/media/image26.png",
+        "bytes": 228725
+      },
+      {
+        "name": "word/media/image34.png",
+        "bytes": 247789
+      },
+      {
+        "name": "word/media/image32.png",
+        "bytes": 205300
+      },
+      {
+        "name": "word/media/image41.png",
+        "bytes": 182460
+      },
+      {
+        "name": "word/media/image40.png",
+        "bytes": 215913
+      },
+      {
+        "name": "word/media/image39.png",
+        "bytes": 189698
+      },
+      {
+        "name": "word/media/image38.png",
+        "bytes": 130276
+      },
+      {
+        "name": "word/media/image37.png",
+        "bytes": 266222
+      },
+      {
+        "name": "word/media/image36.png",
+        "bytes": 361330
+      },
+      {
+        "name": "word/media/image35.png",
+        "bytes": 278262
+      },
+      {
+        "name": "word/media/image21.png",
+        "bytes": 275871
+      },
+      {
+        "name": "word/media/image33.png",
+        "bytes": 224396
+      },
+      {
+        "name": "word/media/image31.png",
+        "bytes": 191141
+      },
+      {
+        "name": "word/media/image18.png",
+        "bytes": 293441
+      },
+      {
+        "name": "word/media/image19.png",
+        "bytes": 272395
+      },
+      {
+        "name": "word/media/image20.png",
+        "bytes": 186316
+      },
+      {
+        "name": "word/media/image6.png",
+        "bytes": 153033
+      },
+      {
+        "name": "word/media/image5.png",
+        "bytes": 182331
+      },
+      {
+        "name": "word/media/image4.png",
+        "bytes": 202112
+      },
+      {
+        "name": "word/media/image3.png",
+        "bytes": 251662
+      },
+      {
+        "name": "word/media/image2.png",
+        "bytes": 91425
+      },
+      {
+        "name": "word/media/image1.png",
+        "bytes": 30626
+      },
+      {
+        "name": "word/media/image8.png",
+        "bytes": 165155
+      },
+      {
+        "name": "word/media/image7.png",
+        "bytes": 152282
+      },
+      {
+        "name": "word/media/image10.png",
+        "bytes": 169724
+      },
+      {
+        "name": "word/media/image17.png",
+        "bytes": 310895
+      },
+      {
+        "name": "word/media/image16.png",
+        "bytes": 361736
+      },
+      {
+        "name": "word/media/image9.png",
+        "bytes": 166691
+      },
+      {
+        "name": "word/media/image15.png",
+        "bytes": 380549
+      },
+      {
+        "name": "word/media/image13.png",
+        "bytes": 410181
+      },
+      {
+        "name": "word/media/image11.png",
+        "bytes": 186224
+      },
+      {
+        "name": "word/media/image14.png",
+        "bytes": 403575
+      },
+      {
+        "name": "word/media/image12.png",
+        "bytes": 300175
+      }
+    ],
+    "additional_parts": [
+      {
+        "part": "word/footer2.xml",
+        "text": ""
+      },
+      {
+        "part": "word/header1.xml",
+        "text": ""
+      },
+      {
+        "part": "word/endnotes.xml",
+        "text": ""
+      },
+      {
+        "part": "word/footnotes.xml",
+        "text": ""
+      },
+      {
+        "part": "word/footer1.xml",
+        "text": ""
+      },
+      {
+        "part": "word/header2.xml",
+        "text": ""
+      },
+      {
+        "part": "word/footer3.xml",
+        "text": "11"
+      }
+    ],
+    "sha256": "56bf08c3897ef7ff250d839ced1a8e1eab810d00dff68ed5e78e3a1e674051a8",
+    "characters": 47294
+  },
+  {
+    "name": "OtchetOAP (1).docx",
+    "key": "oap_old",
+    "paragraphs": 1158,
+    "tables": 8,
+    "sections": [
+      "<w:sectPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidR=\"00606991\" w:rsidSect=\"00DC712D\"><w:headerReference w:type=\"even\" r:id=\"rId9\"/><w:headerReference w:type=\"default\" r:id=\"rId10\"/><w:pgSz w:w=\"11906\" w:h=\"16838\"/><w:pgMar w:top=\"1134\" w:right=\"850\" w:bottom=\"1134\" w:left=\"1701\" w:header=\"708\" w:footer=\"708\" w:gutter=\"0\"/><w:cols w:space=\"708\"/><w:docGrid w:linePitch=\"360\"/></w:sectPr>",
+      "<w:sectPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidR=\"000745F1\" w:rsidSect=\"002D4A64\"><w:headerReference w:type=\"default\" r:id=\"rId20\"/><w:pgSz w:w=\"11906\" w:h=\"16838\"/><w:pgMar w:top=\"1134\" w:right=\"850\" w:bottom=\"1134\" w:left=\"1701\" w:header=\"708\" w:footer=\"708\" w:gutter=\"0\"/><w:cols w:space=\"708\"/><w:docGrid w:linePitch=\"360\"/></w:sectPr>",
+      "<w:sectPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidR=\"00AC52D0\" w:rsidRPr=\"00D33ADA\" w:rsidSect=\"000745F1\"><w:headerReference w:type=\"default\" r:id=\"rId30\"/><w:pgSz w:w=\"11906\" w:h=\"16838\"/><w:pgMar w:top=\"1134\" w:right=\"850\" w:bottom=\"1134\" w:left=\"1701\" w:header=\"708\" w:footer=\"708\" w:gutter=\"0\"/><w:cols w:space=\"708\"/><w:docGrid w:linePitch=\"360\"/></w:sectPr>"
+    ],
+    "media": [
+      {
+        "name": "word/media/image14.png",
+        "bytes": 131155
+      },
+      {
+        "name": "word/media/image17.png",
+        "bytes": 127531
+      },
+      {
+        "name": "word/media/image9.png",
+        "bytes": 105859
+      },
+      {
+        "name": "word/media/image10.png",
+        "bytes": 109273
+      },
+      {
+        "name": "word/media/image12.png",
+        "bytes": 738413
+      },
+      {
+        "name": "word/media/image13.png",
+        "bytes": 111247
+      },
+      {
+        "name": "word/media/image16.png",
+        "bytes": 132483
+      },
+      {
+        "name": "word/media/image15.png",
+        "bytes": 130738
+      },
+      {
+        "name": "word/media/image11.png",
+        "bytes": 126826
+      },
+      {
+        "name": "word/media/image6.png",
+        "bytes": 741352
+      },
+      {
+        "name": "word/media/image7.png",
+        "bytes": 136251
+      },
+      {
+        "name": "word/media/image8.png",
+        "bytes": 127800
+      },
+      {
+        "name": "word/media/image2.png",
+        "bytes": 71610
+      },
+      {
+        "name": "word/media/image1.png",
+        "bytes": 76337
+      },
+      {
+        "name": "word/media/image4.png",
+        "bytes": 127245
+      },
+      {
+        "name": "word/media/image5.png",
+        "bytes": 109738
+      },
+      {
+        "name": "word/media/image3.png",
+        "bytes": 106053
+      }
+    ],
+    "additional_parts": [
+      {
+        "part": "word/header4.xml",
+        "text": ""
+      },
+      {
+        "part": "word/header3.xml",
+        "text": "31"
+      },
+      {
+        "part": "word/header1.xml",
+        "text": "10"
+      },
+      {
+        "part": "word/endnotes.xml",
+        "text": ""
+      },
+      {
+        "part": "word/header2.xml",
+        "text": ""
+      },
+      {
+        "part": "word/footnotes.xml",
+        "text": ""
+      }
+    ],
+    "sha256": "9a6410f4a7210f0bd16de44a25bfb220a71a51625a5422b9450ccc6b4dd3a07b",
+    "characters": 84650
+  },
+  {
+    "name": "UP_BD.docx",
+    "key": "bd",
+    "paragraphs": 1014,
+    "tables": 12,
+    "sections": [
+      "<w:sectPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:aink=\"http://schemas.microsoft.com/office/drawing/2016/ink\" xmlns:am3d=\"http://schemas.microsoft.com/office/drawing/2017/model3d\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:oel=\"http://schemas.microsoft.com/office/2019/extlst\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidR=\"00672EC0\"><w:footerReference w:type=\"default\" r:id=\"rId8\"/><w:pgSz w:w=\"11906\" w:h=\"16838\"/><w:pgMar w:top=\"1134\" w:right=\"850\" w:bottom=\"1134\" w:left=\"1701\" w:header=\"708\" w:footer=\"708\" w:gutter=\"0\"/><w:pgNumType w:start=\"1\"/><w:cols w:space=\"720\"/></w:sectPr>",
+      "<w:sectPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:aink=\"http://schemas.microsoft.com/office/drawing/2016/ink\" xmlns:am3d=\"http://schemas.microsoft.com/office/drawing/2017/model3d\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:oel=\"http://schemas.microsoft.com/office/2019/extlst\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidR=\"00106142\" w:rsidRPr=\"00106142\" w:rsidSect=\"00672EC0\"><w:type w:val=\"continuous\"/><w:pgSz w:w=\"11906\" w:h=\"16838\"/><w:pgMar w:top=\"1134\" w:right=\"850\" w:bottom=\"1134\" w:left=\"1701\" w:header=\"708\" w:footer=\"708\" w:gutter=\"0\"/><w:pgNumType w:start=\"10\"/><w:cols w:space=\"720\"/></w:sectPr>",
+      "<w:sectPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:aink=\"http://schemas.microsoft.com/office/drawing/2016/ink\" xmlns:am3d=\"http://schemas.microsoft.com/office/drawing/2017/model3d\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:oel=\"http://schemas.microsoft.com/office/2019/extlst\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidR=\"008B0C01\" w:rsidRPr=\"00524674\" w:rsidSect=\"00106142\"><w:footerReference w:type=\"default\" r:id=\"rId41\"/><w:pgSz w:w=\"11906\" w:h=\"16838\"/><w:pgMar w:top=\"1134\" w:right=\"850\" w:bottom=\"1134\" w:left=\"1701\" w:header=\"708\" w:footer=\"708\" w:gutter=\"0\"/><w:pgNumType w:start=\"10\"/><w:cols w:space=\"720\"/></w:sectPr>"
+    ],
+    "media": [
+      {
+        "name": "word/media/image29.png",
+        "bytes": 50645
+      },
+      {
+        "name": "word/media/image3.png",
+        "bytes": 21088
+      },
+      {
+        "name": "word/media/image1.png",
+        "bytes": 43245
+      },
+      {
+        "name": "word/media/image2.png",
+        "bytes": 130729
+      },
+      {
+        "name": "word/media/image4.png",
+        "bytes": 24563
+      },
+      {
+        "name": "word/media/image5.png",
+        "bytes": 25249
+      },
+      {
+        "name": "word/media/image6.png",
+        "bytes": 26412
+      },
+      {
+        "name": "word/media/image7.png",
+        "bytes": 40519
+      },
+      {
+        "name": "word/media/image8.png",
+        "bytes": 10686
+      },
+      {
+        "name": "word/media/image9.png",
+        "bytes": 11239
+      },
+      {
+        "name": "word/media/image10.png",
+        "bytes": 49220
+      },
+      {
+        "name": "word/media/image11.png",
+        "bytes": 16350
+      },
+      {
+        "name": "word/media/image12.png",
+        "bytes": 57105
+      },
+      {
+        "name": "word/media/image13.png",
+        "bytes": 21766
+      },
+      {
+        "name": "word/media/image14.png",
+        "bytes": 22535
+      },
+      {
+        "name": "word/media/image15.png",
+        "bytes": 22108
+      },
+      {
+        "name": "word/media/image16.png",
+        "bytes": 28877
+      },
+      {
+        "name": "word/media/image17.png",
+        "bytes": 27884
+      },
+      {
+        "name": "word/media/image18.png",
+        "bytes": 96498
+      },
+      {
+        "name": "word/media/image19.png",
+        "bytes": 33446
+      },
+      {
+        "name": "word/media/image20.png",
+        "bytes": 59827
+      },
+      {
+        "name": "word/media/image21.png",
+        "bytes": 2852
+      },
+      {
+        "name": "word/media/image22.png",
+        "bytes": 124255
+      },
+      {
+        "name": "word/media/image23.png",
+        "bytes": 13599
+      },
+      {
+        "name": "word/media/image24.png",
+        "bytes": 9953
+      },
+      {
+        "name": "word/media/image25.png",
+        "bytes": 13018
+      },
+      {
+        "name": "word/media/image26.png",
+        "bytes": 9187
+      },
+      {
+        "name": "word/media/image27.png",
+        "bytes": 20730
+      },
+      {
+        "name": "word/media/image28.png",
+        "bytes": 40116
+      },
+      {
+        "name": "word/media/image30.png",
+        "bytes": 26696
+      },
+      {
+        "name": "word/media/image31.png",
+        "bytes": 2829
+      },
+      {
+        "name": "word/media/image32.png",
+        "bytes": 81633
+      }
+    ],
+    "additional_parts": [
+      {
+        "part": "word/endnotes.xml",
+        "text": ""
+      },
+      {
+        "part": "word/footer1.xml",
+        "text": "2"
+      },
+      {
+        "part": "word/footer2.xml",
+        "text": ""
+      },
+      {
+        "part": "word/footnotes.xml",
+        "text": ""
+      }
+    ],
+    "sha256": "ca863562de93b9dfd33f3514b74fdd972a87fbc14c5e17d488ed4ae243b01451",
+    "characters": 47288
+  },
+  {
+    "name": "УП_02.01_Толстов.docx",
+    "key": "up0201",
+    "paragraphs": 684,
+    "tables": 8,
+    "sections": [
+      "<w:sectPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:a15=\"http://schemas.microsoft.com/office/drawing/2012/main\" xmlns:asvg=\"http://schemas.microsoft.com/office/drawing/2016/SVG/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:co=\"http://ncloudtech.com\" xmlns:co-ooxml=\"http://ncloudtech.com/ooxml\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:pic=\"http://schemas.openxmlformats.org/drawingml/2006/picture\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:s=\"http://schemas.openxmlformats.org/officeDocument/2006/sharedTypes\" xmlns:sl=\"http://schemas.openxmlformats.org/schemaLibrary/2006/main\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" xmlns:x=\"urn:schemas-microsoft-com:office:excel\" xmlns:x14=\"http://schemas.microsoft.com/office/spreadsheetml/2009/9/main\" xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\" xmlns:xm=\"http://schemas.microsoft.com/office/excel/2006/main\">\n          <w:headerReference r:id=\"rId4\" w:type=\"default\"/>\n          <w:footerReference r:id=\"rId5\" w:type=\"default\"/>\n          <w:pgSz w:h=\"16838\" w:orient=\"portrait\" w:w=\"11906\"/>\n          <w:pgMar w:bottom=\"1134\" w:footer=\"708\" w:gutter=\"0\" w:header=\"708\" w:left=\"1701\" w:right=\"850\" w:top=\"1134\"/>\n          <w:pgNumType w:start=\"1\"/>\n        </w:sectPr>\n      ",
+      "<w:sectPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:a15=\"http://schemas.microsoft.com/office/drawing/2012/main\" xmlns:asvg=\"http://schemas.microsoft.com/office/drawing/2016/SVG/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:co=\"http://ncloudtech.com\" xmlns:co-ooxml=\"http://ncloudtech.com/ooxml\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:pic=\"http://schemas.openxmlformats.org/drawingml/2006/picture\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:s=\"http://schemas.openxmlformats.org/officeDocument/2006/sharedTypes\" xmlns:sl=\"http://schemas.openxmlformats.org/schemaLibrary/2006/main\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" xmlns:x=\"urn:schemas-microsoft-com:office:excel\" xmlns:x14=\"http://schemas.microsoft.com/office/spreadsheetml/2009/9/main\" xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\" xmlns:xm=\"http://schemas.microsoft.com/office/excel/2006/main\">\n          <w:footerReference r:id=\"rId1\" w:type=\"default\"/>\n          <w:pgSz w:h=\"16838\" w:orient=\"portrait\" w:w=\"11906\"/>\n          <w:pgMar w:bottom=\"1134\" w:footer=\"708\" w:gutter=\"0\" w:header=\"708\" w:left=\"1701\" w:right=\"850\" w:top=\"1134\"/>\n          <w:pgNumType w:start=\"1\"/>\n        </w:sectPr>\n      ",
+      "<w:sectPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:a15=\"http://schemas.microsoft.com/office/drawing/2012/main\" xmlns:asvg=\"http://schemas.microsoft.com/office/drawing/2016/SVG/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:co=\"http://ncloudtech.com\" xmlns:co-ooxml=\"http://ncloudtech.com/ooxml\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:pic=\"http://schemas.openxmlformats.org/drawingml/2006/picture\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:s=\"http://schemas.openxmlformats.org/officeDocument/2006/sharedTypes\" xmlns:sl=\"http://schemas.openxmlformats.org/schemaLibrary/2006/main\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" xmlns:x=\"urn:schemas-microsoft-com:office:excel\" xmlns:x14=\"http://schemas.microsoft.com/office/spreadsheetml/2009/9/main\" xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\" xmlns:xm=\"http://schemas.microsoft.com/office/excel/2006/main\">\n          <w:footerReference r:id=\"rId6\" w:type=\"default\"/>\n          <w:pgSz w:h=\"16838\" w:orient=\"portrait\" w:w=\"11906\"/>\n          <w:pgMar w:bottom=\"1134\" w:footer=\"708\" w:gutter=\"0\" w:header=\"708\" w:left=\"1701\" w:right=\"850\" w:top=\"1134\"/>\n          <w:pgNumType w:start=\"11\"/>\n        </w:sectPr>\n      ",
+      "<w:sectPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:a15=\"http://schemas.microsoft.com/office/drawing/2012/main\" xmlns:asvg=\"http://schemas.microsoft.com/office/drawing/2016/SVG/main\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:co=\"http://ncloudtech.com\" xmlns:co-ooxml=\"http://ncloudtech.com/ooxml\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:pic=\"http://schemas.openxmlformats.org/drawingml/2006/picture\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:s=\"http://schemas.openxmlformats.org/officeDocument/2006/sharedTypes\" xmlns:sl=\"http://schemas.openxmlformats.org/schemaLibrary/2006/main\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" xmlns:x=\"urn:schemas-microsoft-com:office:excel\" xmlns:x14=\"http://schemas.microsoft.com/office/spreadsheetml/2009/9/main\" xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\" xmlns:xm=\"http://schemas.microsoft.com/office/excel/2006/main\">\n      <w:pgSz w:h=\"16838\" w:orient=\"portrait\" w:w=\"11906\"/>\n      <w:pgMar w:bottom=\"1134\" w:footer=\"708\" w:gutter=\"0\" w:header=\"708\" w:left=\"1701\" w:right=\"850\" w:top=\"1134\"/>\n    </w:sectPr>\n  "
+    ],
+    "media": [
+      {
+        "name": "word/media/1.png",
+        "bytes": 46288
+      },
+      {
+        "name": "word/media/2.png",
+        "bytes": 22726
+      },
+      {
+        "name": "word/media/3.png",
+        "bytes": 103410
+      },
+      {
+        "name": "word/media/4.png",
+        "bytes": 31760
+      },
+      {
+        "name": "word/media/5.png",
+        "bytes": 46434
+      },
+      {
+        "name": "word/media/6.png",
+        "bytes": 25333
+      },
+      {
+        "name": "word/media/7.png",
+        "bytes": 46434
+      },
+      {
+        "name": "word/media/8.png",
+        "bytes": 32709
+      },
+      {
+        "name": "word/media/9.png",
+        "bytes": 104925
+      },
+      {
+        "name": "word/media/10.png",
+        "bytes": 32709
+      },
+      {
+        "name": "word/media/11.png",
+        "bytes": 46288
+      },
+      {
+        "name": "word/media/12.png",
+        "bytes": 75757
+      },
+      {
+        "name": "word/media/13.png",
+        "bytes": 109175
+      },
+      {
+        "name": "word/media/14.png",
+        "bytes": 22721
+      },
+      {
+        "name": "word/media/15.png",
+        "bytes": 185062
+      },
+      {
+        "name": "word/media/16.png",
+        "bytes": 43155
+      },
+      {
+        "name": "word/media/17.png",
+        "bytes": 25333
+      },
+      {
+        "name": "word/media/18.png",
+        "bytes": 43155
+      },
+      {
+        "name": "word/media/19.png",
+        "bytes": 104925
+      },
+      {
+        "name": "word/media/20.png",
+        "bytes": 75757
+      }
+    ],
+    "additional_parts": [
+      {
+        "part": "word/footer1.xml",
+        "text": ""
+      },
+      {
+        "part": "word/header2.xml",
+        "text": ""
+      },
+      {
+        "part": "word/footer3.xml",
+        "text": ""
+      },
+      {
+        "part": "word/header4.xml",
+        "text": ""
+      },
+      {
+        "part": "word/footer5.xml",
+        "text": ""
+      },
+      {
+        "part": "word/footer6.xml",
+        "text": ""
+      }
+    ],
+    "sha256": "c830217c0c9cc6063cc987f6869be706da4aaf0837c09d2f733b3de4d3ba7afc",
+    "characters": 47152
+  },
+  {
+    "name": "УП_01.02.docx",
+    "key": "up0102",
+    "paragraphs": 412,
+    "tables": 6,
+    "sections": [
+      "<w:sectPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:aink=\"http://schemas.microsoft.com/office/drawing/2016/ink\" xmlns:am3d=\"http://schemas.microsoft.com/office/drawing/2017/model3d\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:oel=\"http://schemas.microsoft.com/office/2019/extlst\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w:rsidR=\"00A05F66\" w:rsidRPr=\"00A66D5A\"><w:pgSz w:w=\"11906\" w:h=\"16838\"/><w:pgMar w:top=\"1134\" w:right=\"850\" w:bottom=\"1134\" w:left=\"1701\" w:header=\"708\" w:footer=\"708\" w:gutter=\"0\"/><w:pgNumType w:start=\"1\"/><w:cols w:space=\"720\"/></w:sectPr>"
+    ],
+    "media": [],
+    "additional_parts": [],
+    "sha256": "d2724e27191b233def0522210256ab8bd66e030874e326b602455f3f8de456b2",
+    "characters": 22165
+  }
+]
